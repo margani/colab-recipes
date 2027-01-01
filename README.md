@@ -47,6 +47,12 @@ Open any notebook straight from GitHub in Colab; nothing to install.
 |---|---|---|
 | [mirror-directory](notebooks/web/mirror-directory.ipynb) | Download every file under a web directory listing into Drive | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/margani/colab-recipes/blob/main/notebooks/web/mirror-directory.ipynb) |
 
+## data
+
+| Recipe | What it does | Open |
+|---|---|---|
+| [gb-electricity-story](notebooks/data/gb-electricity-story.ipynb) | Ten charts on Britain's electricity since 2009, from NESO data | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/margani/colab-recipes/blob/main/notebooks/data/gb-electricity-story.ipynb) |
+
 ## Adding a recipe
 
 1. Copy `templates/recipe-template.ipynb` into `notebooks/<category>/<kebab-name>.ipynb`.
